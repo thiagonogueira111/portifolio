@@ -5,12 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Meu Portfólio Profissional</title>
     <style>
-        /* --- Variáveis de Cores e Configurações Gerais --- */
         :root {
-            --primary-color: #007bff; /* Azul destaque */
-            --secondary-color: #1a1a1a; /* Fundo escuro */
-            --text-color: #f4f4f4; /* Texto claro */
-            --bg-card: #2d2d2d; /* Fundo dos cartões */
+            --primary-color: #007bff; 
+            --secondary-color: #1a1a1a; 
+            --text-color: #f4f4f4; 
+            --bg-card: #2d2d2d; 
             --font-main: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
         }
 
@@ -31,7 +30,6 @@
             scroll-behavior: smooth;
         }
 
-        /* --- Cabeçalho e Navegação --- */
         header {
             background-color: rgba(0, 0, 0, 0.9);
             position: fixed;
@@ -76,7 +74,6 @@
             color: var(--primary-color);
         }
 
-        /* --- Seção Hero (Início) --- */
         .hero {
             height: 100vh;
             display: flex;
@@ -115,7 +112,6 @@
             background-color: #0056b3;
         }
 
-        /* --- Seções Gerais --- */
         section {
             padding: 80px 20px;
             max-width: 1100px;
@@ -134,16 +130,13 @@
             transform: translateX(-50%);
         }
 
-        /* --- Sobre Mim (ALTERADO) --- */
         .about-content {
-            /* Simplificado para centralizar o texto */
             text-align: center;
-            max-width: 800px; /* Limita a largura para o texto não ficar muito esticado */
-            margin: 0 auto;   /* Centraliza o bloco na tela */
+            max-width: 800px; 
+            margin: 0 auto;  
             font-size: 1.1rem;
         }
         
-        /* --- Projetos (Grid) --- */
         .projects-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -183,7 +176,6 @@
             display: block;
         }
 
-        /* --- Rodapé --- */
         footer {
             background-color: #111;
             text-align: center;
@@ -198,7 +190,6 @@
             font-size: 1.2rem;
         }
 
-        /* --- Responsividade (Mobile) --- */
         @media (max-width: 768px) {
             .hero h1 { font-size: 2rem; }
             nav ul { display: none; }
@@ -209,7 +200,7 @@
 
     <header>
         <nav>
-            <div class="logo">DevPortfolio.</div>
+            <div class="logo">Portifólio</div>
             <ul>
                 <li><a href="#home">Início</a></li>
                 <li><a href="#sobre">Sobre</a></li>
@@ -220,47 +211,47 @@
     </header>
 
     <section id="home" class="hero">
-        <h1>Olá, eu sou [Seu Nome]</h1>
-        <p>Desenvolvedor Web | Designer | Criativo</p>
+        <h1>Olá, eu sou Thiago Nogueira</h1>
+        <p>Estudante de Informática</p>
         <a href="#projetos" class="btn">Ver Meus Trabalhos</a>
     </section>
 
     <section id="sobre">
         <h2>Sobre Mim</h2>
         <div class="about-content">
-            <p>Sou um desenvolvedor apaixonado por criar soluções web modernas e funcionais. Tenho experiência em HTML, CSS, JavaScript e adoro aprender novas tecnologias.</p>
+            <p> Tenhoo 18 anos e atualmente estou cursando o 5 periodo do ensino médio tecnico no Instituto Federal do Rio de Janeiro, Campus Niterói.</p>
             <br>
-            <p>Meu objetivo é transformar ideias em realidade digital, focando sempre na experiência do usuário e na qualidade do código. Estou sempre em busca de novos desafios que me permitam evoluir profissionalmente.</p>
         </div>
     </section>
 
     <section id="projetos">
         <h2>Meus Projetos</h2>
+        <h3>Link para acessar: https://github.com/thiagonogueira111/app-2025.2-tt.git</h3>
         <div class="projects-grid">
             <div class="project-card">
                 <img src="https://via.placeholder.com/400x250" alt="Projeto 1">
                 <div class="card-info">
-                    <h3>Nome do Projeto 1</h3>
-                    <p>Uma breve descrição do que este projeto faz e qual problema ele resolve.</p>
-                    <span class="tech-stack">HTML • CSS • JS</span>
+                    <h3>Check Point 1</h3>
+                    <p> Um painel de controle do comandante "TH", em uma missão interplanetária.</p>
+                    <span class="tech-stack">React</span>
                 </div>
             </div>
 
             <div class="project-card">
                 <img src="https://via.placeholder.com/400x250" alt="Projeto 2">
                 <div class="card-info">
-                    <h3>Nome do Projeto 2</h3>
-                    <p>Descrição do segundo projeto incrível que você desenvolveu.</p>
-                    <span class="tech-stack">React • Node.js</span>
+                    <h3>Check Point 2</h3>
+                    <p>Em RPG medieval onde o jogador controla seu pesonagem e acessa o inventário, as missões, tudo em tempo real.</p>
+                    <span class="tech-stack">React</span>
                 </div>
             </div>
 
             <div class="project-card">
                 <img src="https://via.placeholder.com/400x250" alt="Projeto 3">
                 <div class="card-info">
-                    <h3>Nome do Projeto 3</h3>
-                    <p>Mais um exemplo de trabalho para demonstrar suas habilidades.</p>
-                    <span class="tech-stack">Python • Django</span>
+                    <h3>Check Point 3</h3>
+                    <p>Um clone do Spotify, onde podemos ciar playlists, favoritar musicas, entre outras funcionalidades</p>
+                    <span class="tech-stack">React</span>
                 </div>
             </div>
         </div>
@@ -270,8 +261,9 @@
         <h2>Contato</h2>
         <div style="text-align: center;">
             <p>Interessado em trabalhar comigo? Envie um e-mail!</p>
+
             <br>
-            <a href="mailto:seuemail@exemplo.com" class="btn">Enviar E-mail</a>
+            <a href="mailto:thiago333@gmail.com" class="btn">Enviar E-mail</a>
         </div>
     </section>
 
@@ -281,7 +273,7 @@
             <a href="#">GitHub</a>
             <a href="#">Instagram</a>
         </div>
-        <p style="margin-top: 20px; font-size: 0.8rem; color: #777;">&copy; 2024 [Seu Nome]. Todos os direitos reservados.</p>
+        <p style="margin-top: 20px; font-size: 0.8rem; color: #777;">&copy; 2025 Thiago Nogueira. Todos os direitos reservados.</p>
     </footer>
 
 </body>
